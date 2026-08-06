@@ -343,3 +343,37 @@ body{
     font-weight: bold;
     font-size: 16px;
 }
+.checkout-btn{
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    background: #7a2cbf;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 3s;
+}
+.checkout-btn:hover{
+    background: #5d1f95;
+}
+.toast{
+    position: fixed;
+    top: 20px;
+    right: -350px;
+    background: #6c4cff;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: .4s;
+    z-index: 9999;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+.toast.show{
+    right: 20px;
+}
